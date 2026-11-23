@@ -51,6 +51,7 @@ bash ../RaBbLE-Grimoire/spells/end-session.sh <feature-slug> "<note>"
 
 ## Rules
 
+- **UI or visual work:** read `../RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Design-System.md` first; `python3 ../RaBbLE-Grimoire/spells/design-lint.py` must stay at 0 errors
 - **Colors:** use Aether CSS vars (`--rabble-*`) and utility classes only — never raw hex values, except where matching `RaBbLE-Palette.md` values 1:1 inside `RaBbLE-render.js` stroke-color constants (canvas API needs literal color strings).
 - **No bundler, no framework.** Files are opened directly in a browser.
 - **No backend logic here.** v1 is local-only (IndexedDB). Sync/backend is later work.

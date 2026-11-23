@@ -32,7 +32,7 @@
       'padding:5px 14px;text-align:center',
       'background:rgba(224,92,111,0.12)',
       'border-bottom:1px solid rgba(224,92,111,0.45)',
-      'color:#e05c6f',
+      'color:#e05c6f', // design-lint: ok, shown when Aether failed to load
       'font-family:monospace',
       'font-size:10px;letter-spacing:.12em;text-transform:uppercase',
     ].join(';');

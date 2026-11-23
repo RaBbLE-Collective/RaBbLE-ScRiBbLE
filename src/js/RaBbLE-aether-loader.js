@@ -30,9 +30,9 @@
     banner.style.cssText = [
       'position:fixed;top:0;left:0;right:0;z-index:9999',
       'padding:5px 14px;text-align:center',
-      'background:rgba(214,0,0,0.12)',
-      'border-bottom:1px solid rgba(214,0,0,0.45)',
-      'color:#d60000', // design-lint: ok, shown when Aether failed to load
+      'background:rgba(255,45,77,0.12)',
+      'border-bottom:1px solid rgba(255,45,77,0.45)',
+      'color:#ff2d4d', // design-lint: ok, shown when Aether failed to load
       'font-family:monospace',
       'font-size:10px;letter-spacing:.12em;text-transform:uppercase',
     ].join(';');

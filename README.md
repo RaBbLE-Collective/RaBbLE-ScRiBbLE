@@ -1,8 +1,15 @@
-# RaBbLE-ScRiBbLE
+<h1 align="center">RaBbLE-ScRiBbLE</h1>
 
-A note-taking app with an infinite canvas, glowing pen ink and typed text, built for iPad with Apple Pencil and usable with a mouse and keyboard. Notes stay on your device; there is no account, server or sync yet.
+<p align="center">Notes on an infinite canvas</p>
 
-Live at [scribble.joinrabble.world](https://scribble.joinrabble.world).
+<p align="center"><code>spark ~ scribble >> glowing ink, typed text, nothing leaves your device // %CANVAS%</code></p>
+
+I am a note-taking app with an infinite canvas, glowing pen ink and typed text.
+
+I am built for iPad with Apple Pencil and usable with a mouse and keyboard. Notes stay on your device; there is no account, server or sync yet.
+
+> [!NOTE]
+> Live at [scribble.joinrabble.world](https://scribble.joinrabble.world).
 
 ## Quickstart
 

@@ -20,6 +20,6 @@ Open <http://localhost:8080/index.html>.
 
 All documentation is in the [Grimoire](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-ScRiBbLE/RaBbLE-ScRiBbLE-Overview.md): [Overview](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-ScRiBbLE/RaBbLE-ScRiBbLE-Overview.md) · [Files and deploying](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-ScRiBbLE/RaBbLE-ScRiBbLE-Reference.md)
 
-## Licence
+## License
 
 Source-available under the RaBbLE Sovereign Accord: free for personal use, commercial use by agreement. See [LICENSE](LICENSE).

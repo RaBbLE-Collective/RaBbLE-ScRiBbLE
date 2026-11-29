@@ -21,10 +21,10 @@
   'use strict';
 
   var COLORS = {
-    white:   '#e8e6f0',
-    violet:  '#bf5fff',
-    cyan:    '#00f5ff',
-    magenta: '#ff2d78',
+    white:   '#e8e6f0', // design-lint: ok, ink is saved data
+    violet:  '#bf5fff', // design-lint: ok, ink is saved data
+    cyan:    '#00f5ff', // design-lint: ok, ink is saved data
+    magenta: '#ff2d9b', // design-lint: ok, ink is saved data
   };
 
   var BASE_PEN_WIDTH = 4;

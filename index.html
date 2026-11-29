@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>ScRiBbLE — RaBbLE</title>
 <meta name="description" content="ScRiBbLE: an infinite neon whiteboard for ink and text. Part of the RaBbLE Collective.">
-<meta name="theme-color" content="#0a0010">
+<meta name="theme-color" content="#0a0010"><!-- design-lint: ok, a meta tag cannot read a token -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="ScRiBbLE">
@@ -29,10 +29,10 @@
     <span id="entityMark" class="scribble-entity-mark" aria-hidden="true"></span>
 
     <div class="scribble-swatches" role="group" aria-label="Ink color">
-      <button class="scribble-swatch is-active" data-color="white" style="--sw:#e8e6f0" aria-label="White ink"></button>
-      <button class="scribble-swatch" data-color="violet" style="--sw:#bf5fff" aria-label="Violet ink"></button>
-      <button class="scribble-swatch" data-color="cyan" style="--sw:#00f5ff" aria-label="Cyan ink"></button>
-      <button class="scribble-swatch" data-color="magenta" style="--sw:#ff2d78" aria-label="Magenta ink"></button>
+      <button class="scribble-swatch is-active" data-color="white" style="--sw:var(--rabble-text)" aria-label="White ink"></button>
+      <button class="scribble-swatch" data-color="violet" style="--sw:var(--rabble-violet)" aria-label="Violet ink"></button>
+      <button class="scribble-swatch" data-color="cyan" style="--sw:var(--rabble-cyan)" aria-label="Cyan ink"></button>
+      <button class="scribble-swatch" data-color="magenta" style="--sw:var(--rabble-magenta)" aria-label="Magenta ink"></button>
     </div>
 
     <div class="scribble-toolbar-spacer"></div>
@@ -59,14 +59,6 @@
 <script src="/src/js/RaBbLE-text-tool.js"></script>
 <script src="/src/js/RaBbLE-toolbar.js"></script>
 <script src="/src/js/RaBbLE-app.js"></script>
-<script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js').catch(function (err) {
-        console.warn('[ScRiBbLE] service worker registration failed:', err);
-      });
-    });
-  }
-</script>
+<script src="/src/js/RaBbLE-sw-register.js"></script>
 </body>
 </html>

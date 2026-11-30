@@ -36,19 +36,13 @@ Built for iPad with Apple Pencil and usable with a mouse and keyboard. Notes sta
 
 ## Quickstart
 
-### Human
-
 A static page with no build step. From this folder:
 
 ```sh
 python3 -m http.server 8080
 ```
 
-Open <http://localhost:8080/index.html>.
-
-### Agent
-
-Read `AGENT.md` in this folder. Work on `new-horizons`.
+Open <http://localhost:8080/index.html>. Then read `AGENT.md`. Work on `new-horizons`.
 
 ## Docs
 

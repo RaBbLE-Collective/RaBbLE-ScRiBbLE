@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="128" alt="RaBbLE-ScRiBbLE">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-ScRiBbLE/assets/logo.svg" width="128" alt="RaBbLE-ScRiBbLE">
 </p>
 
 <h1 align="center">RaBbLE-ScRiBbLE</h1>
@@ -7,9 +7,9 @@
 <p align="center">Notes on an infinite canvas</p>
 
 <p align="center">
-  <img src="assets/badges/version.svg" alt="Version v0.1.0">
-  <img src="assets/badges/live.svg" alt="Live: scribble.joinrabble.world">
-  <img src="assets/badges/storage.svg" alt="Storage: local-first">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/assets/badges/version-0.1.0.svg" alt="Version v0.1.0">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-ScRiBbLE/assets/badges/live.svg" alt="Live: scribble.joinrabble.world">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-ScRiBbLE/assets/badges/storage.svg" alt="Storage: local-first">
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ Built for iPad with Apple Pencil and usable with a mouse and keyboard. Notes sta
 ## Screenshots
 
 <p align="center">
-  <img src="assets/shots/scribble-canvas.png" width="760" alt="RaBbLE-ScRiBbLE infinite canvas">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-ScRiBbLE/assets/shots/scribble-canvas.png" width="760" alt="RaBbLE-ScRiBbLE infinite canvas">
 </p>
 
 ## Quickstart
